@@ -1,6 +1,26 @@
 <!doctype html>
 <html>
-<head><title>Zephyr Ledger</title></head>
+<head>
+<title>Zephyr Ledger</title>
+<script>
+(function(apiKey){
+    (function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=o._q||[];
+    v=['initialize','identify','updateOptions','pageLoad','track', 'trackAgent'];for(w=0,x=v.length;w<x;++w)(function(m){
+    o[m]=o[m]||function(){o._q[m===v[0]?'unshift':'push']([m].concat([].slice.call(arguments,0)));};})(v[w]);
+    y=e.createElement(n);y.async=!0;y.src='https://cdn.pendo.io/agent/static/'+apiKey+'/pendo.js';
+    z=e.getElementsByTagName(n)[0];z.parentNode.insertBefore(y,z);})(window,document,'script','pendo');
+})('0d85a05c-7f4b-4f2d-9b43-d81084703a1f');
+</script>
+<script>
+// Boot Novus by Pendo once with an anonymous visitor. An empty id lets the SDK
+// reuse a previous visitor from cookies or localStorage, or create a new one.
+pendo.initialize({
+    visitor: {
+        id: ''
+    }
+});
+</script>
+</head>
 <body>
 <nav><a href="/billing">Billing</a> <a href="/reports">Reports</a> <a href="/settings">Settings</a></nav>
 <main>
